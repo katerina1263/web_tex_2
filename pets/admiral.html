@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Адмирал</title>
+
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/pet-page.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+    <script defer src="../js/active-menu.js"></script>
+    <script defer src="../js/menu.js"></script>
+    <script>
+      window.petSlides = [
+        { image: '../images/dogs/admiral1.jpg', link: '../images/dogs/admiral1.jpg', alt: 'Адмирал 1' },
+        { image: '../images/dogs/admiral2.jpg', link: '../images/dogs/admiral2.jpg', alt: 'Адмирал 2' },
+        { image: '../images/dogs/admiral3.jpg', link: '../images/dogs/admiral3.jpg', alt: 'Адмирал 3' },
+        { image: '../images/dogs/admiral4.jpg', link: '../images/dogs/admiral4.jpg', alt: 'Адмирал 4' }
+      ];
+    </script>
+    <script defer src="../js/slider.js"></script>
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="logo">Приют "Лапки и Хвост"</div>
+        <nav class="nav">
+          <ul class="nav-list">
+            <li><a href="../index.html">Главная</a></li>
+            <li><a href="../pets.html">Питомцы</a></li>
+            <li><a href="../form.html"> Будущим хозяевам </a></li>
+            <li><a href="../contacts.html"> Контакты </a></li>
+          </ul>
+        </nav>
+
+        <button class="burger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="pet-page">
+        <div class="container">
+          <div class="pet-wrapper">
+            <div class="gallery">
+              <a href="../images/dogs/admiral1.jpg" id="slide-link">
+                <img src="../images/dogs/admiral1.jpg" alt="Адмирал" id="current-slide" />
+              </a>
+            </div>
+
+            <div class="pet-info">
+              <h1>Адмирал</h1>
+              <ul>
+                <li><strong>Порода:</strong> метис</li>
+                <li><strong>Пол:</strong> кобель</li>
+                <li><strong>Возраст:</strong> 10 лет 5 месяцев</li>
+                <li><strong>Рост:</strong> 55 см</li>
+                <li><strong>Вес:</strong> примерно 26 кг</li>
+                <li><strong>Прививки:</strong> сделаны</li>
+                <li><strong>Стерилизация:</strong> нет</li>
+              </ul>
+              <h2>О питомце</h2>
+              <p>Адмирал — мудрый и размеренный пёс, который ищет спокойный дом. Он терпелив к детям и другим животным, любит прогулки на свежем воздухе и тёплые места на диване.</p>
+
+              <a href="../form.html" class="adopt-btn"> Заполнить анкету </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

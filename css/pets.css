@@ -1,0 +1,97 @@
+/* Страница питомцев */
+.pets {
+  padding: 50px 0;
+}
+
+.section-title {
+  margin-bottom: 40px;
+  text-align: center;
+  font-size: 48px;
+  color: #111;
+}
+
+/* Галерея */
+.pets-gallery {/*галерея с кнопками*/
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.gallery-window {/*окно просмотра галереи*/
+  width: 100%;
+  overflow: hidden;
+}
+
+.gallery-track {/*лента с карточками питомцев*/
+  display: flex;
+  gap: 25px;
+  padding: 15px;
+  transition: transform 0.5s ease;
+}
+
+.gallery-btn {
+  width: 60px;
+  height: 60px;
+  flex-shrink: 0; /*кнопки не сжимаются при уменьшении окна*/
+  border: none;
+  border-radius: 50%;
+  background: #ff2f92;
+  color: #fff;
+  font-size: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.gallery-btn:hover {
+  box-shadow: 0 8px 20px rgba(255, 47, 146, 0.3);
+}
+
+/* Карточка питомца */
+.pet-card {
+  min-width: calc((100% - 50px) / 3);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #fff;
+  border: 2px solid transparent;
+  transition: 0.3s;
+}
+
+.pet-card:hover {
+  transform: translateY(-5px);
+  border-color: #ff2f92;
+}
+
+.pet-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover; /*изображение заполняет весь блок, сохраняя пропорции, обрезая лишнее*/
+}
+
+/* Контент карточки питомца*/
+.pet-content {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1; /*контент занимает все доступное пространство внутри карточки*/
+  padding: 20px;
+}
+
+.pet-content h2 {
+  margin-bottom: 10px;
+}
+
+.pet-content p {
+  flex-grow: 1; /*текст занимает все доступное пространство*/
+  margin-bottom: 20px;
+  color: #666;
+  line-height: 1.5;
+}
+
+/* Ссылка в карточке питомца */
+.pet-content a {
+  color: #ff2f92;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.3s;
+}

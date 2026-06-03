@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Аглая</title>
+
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/pet-page.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+    <script defer src="../js/active-menu.js"></script>
+    <script defer src="../js/menu.js"></script>
+    <script>
+      window.petSlides = [
+        { image: '../images/dogs/aglaya1.jpg', link: '../images/dogs/aglaya1.jpg', alt: 'Аглая 1' },
+        { image: '../images/dogs/aglaya2.jpg', link: '../images/dogs/aglaya2.jpg', alt: 'Аглая 2' },
+        { image: '../images/dogs/aglaya3.jpg', link: '../images/dogs/aglaya3.jpg', alt: 'Аглая 3' },
+        { image: '../images/dogs/aglaya4.jpg', link: '../images/dogs/aglaya4.jpg', alt: 'Аглая 4' }
+      ];
+    </script>
+    <script defer src="../js/slider.js"></script>
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="logo">Приют "Лапки и Хвост"</div>
+        <nav class="nav">
+          <ul class="nav-list">
+            <li><a href="../index.html">Главная</a></li>
+            <li><a href="../pets.html">Питомцы</a></li>
+            <li><a href="../form.html"> Будущим хозяевам </a></li>
+            <li><a href="../contacts.html"> Контакты </a></li>
+          </ul>
+        </nav>
+
+        <button class="burger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="pet-page">
+        <div class="container">
+          <div class="pet-wrapper">
+            <div class="gallery">
+              <a href="../images/dogs/aglaya1.jpg" id="slide-link">
+                <img src="../images/dogs/aglaya1.jpg" alt="Аглая" id="current-slide" />
+              </a>
+            </div>
+
+            <div class="pet-info">
+              <h1>Аглая</h1>
+              <ul>
+                <li><strong>Порода:</strong> метис</li>
+                <li><strong>Пол:</strong> сука</li>
+                <li><strong>Возраст:</strong> 5 лет 9 месяцев</li>
+                <li><strong>Рост:</strong> 50 см</li>
+                <li><strong>Вес:</strong> примерно 21 кг</li>
+                <li><strong>Прививки:</strong> сделаны</li>
+                <li><strong>Стерилизация:</strong> да</li>
+              </ul>
+              <h2>О питомце</h2>
+              <p>Аглая — спокойная и ласковая собака, которая легко адаптируется к новой семье. Она любит прогулки, тихие вечера дома и обожает, когда её гладят за ушком.</p>
+
+              <a href="../form.html" class="adopt-btn"> Заполнить анкету </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

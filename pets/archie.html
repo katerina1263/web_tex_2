@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Арчи</title>
+
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/pet-page.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+    <script defer src="../js/active-menu.js"></script>
+    <script defer src="../js/menu.js"></script>
+    
+    <script>
+      window.petSlides = [
+        { image: '../images/dogs/archie1.jpg', link: '../images/dogs/archie1.jpg', alt: 'Арчи 1' },
+        { image: '../images/dogs/archie2.jpg', link: '../images/dogs/archie2.jpg', alt: 'Арчи 2' },
+        { image: '../images/dogs/archie3.jpg', link: '../images/dogs/archie3.jpg', alt: 'Арчи 3' },
+        { image: '../images/dogs/archie4.jpg', link: '../images/dogs/archie4.jpg', alt: 'Арчи 4' }
+      ];
+    </script>
+    <script defer src="../js/slider.js"></script>
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="logo">Приют "Лапки и Хвост"</div>
+        <nav class="nav">
+          <ul class="nav-list">
+            <li><a href="../index.html">Главная</a></li>
+            <li><a href="../pets.html">Питомцы</a></li>
+            <li><a href="../form.html"> Будущим хозяевам </a></li>
+            <li><a href="../contacts.html"> Контакты </a></li>
+          </ul>
+        </nav>
+
+        <button class="burger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="pet-page">
+        <div class="container">
+          <div class="pet-wrapper">
+            <div class="gallery">
+              <a href="../images/dogs/archie1.jpg" id="slide-link">
+                <img src="../images/dogs/archie1.jpg" alt="Арчи" id="current-slide" />
+              </a>
+            </div>
+
+            <div class="pet-info">
+              <h1>Арчи</h1>
+              <ul>
+                <li><strong>Порода:</strong> метис</li>
+                <li><strong>Пол:</strong> кобель</li>
+                <li><strong>Возраст:</strong> 4 года 10 месяцев</li>
+                <li><strong>Рост:</strong> 52 см</li>
+                <li><strong>Вес:</strong> 24 кг</li>
+                <li><strong>Прививки:</strong> сделаны</li>
+                <li><strong>Стерилизация:</strong> да</li>
+              </ul>
+              <h2>О питомце</h2>
+              <p>Арчи — дружелюбный и активный пес, который любит прогулки, игры и общение с людьми. Хорошо ладит с детьми и другими собаками. Очень ориентирован на человека и быстро обучается.</p>
+
+              <a href="../form.html" class="adopt-btn"> Заполнить анкету </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

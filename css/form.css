@@ -1,0 +1,164 @@
+.form-section {
+  padding: 60px 0;
+}
+
+.form-wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.form-wrapper h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 42px;
+}
+
+.form-wrapper form {
+  display: grid;
+  gap: 22px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.form-group input:not([type="radio"]):not([type="checkbox"]),
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #edd5df;
+  background: #ffffff;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.12s ease;
+}
+
+.form-group textarea {
+  resize: vertical;/*разрешаем пользователю изменять размер текстовой области по вертикали*/
+}
+
+.form-group input:not([type="radio"]):not([type="checkbox"]):focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #ff2f92;
+  box-shadow: 0 8px 24px rgba(255, 47, 146, 0.08);
+  outline: none;/*убираем стандартную обводку браузера при фокусе*/
+  transform: translateY(-1px);
+}
+
+.form-group input[type="radio"],
+.form-group input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: #ff2f92;
+}
+
+.radio-group,
+.checkbox-group {
+  display: flex;
+  flex-wrap: wrap;/*позволяем элементам переноситься на следующую строку при недостатке места*/
+  gap: 14px;
+}
+
+.radio-group label,
+.checkbox-group label {
+  display: inline-flex;/*делаем лейблы строчно-блочными, чтобы они располагались в одну линию с чекбоксами и радиокнопками*/
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  min-width: 170px;
+  border-radius: 16px;
+  border: 1px solid #edd5df;
+  background: #ffffff;
+  color: #2b2a39;
+  cursor: pointer;
+  user-select: none;/*запрещаем выделение текста при клике на лейблы*/
+  font-weight: 500;
+  transition: transform 0.18s ease, border-color 0.2s ease;
+  
+}
+
+.radio-group label:hover,
+.checkbox-group label:hover {
+  transform: translateY(-1px);
+  border-color: #ff2f92;
+  box-shadow: 0 6px 18px rgba(255, 47, 146, 0.08);
+}
+
+.radio-group label.selected,
+.checkbox-group label.selected {
+  border-color: #ff2f92;
+  box-shadow: 0 6px 18px rgba(255, 47, 146, 0.08);
+}
+
+.radio-group input:focus-visible,
+.checkbox-group input:focus-visible { /*стили для клавиатурного фокуса на радиокнопках и чекбоксах*/
+  outline: 2px solid rgba(255, 47, 146, 0.32);
+  outline-offset: 2px; /*отступ между элементом и обводкой для лучшей видимости*/
+}
+
+.form-wrapper button {
+  width: 100%;
+  padding: 18px;
+  border: none;
+  background: #ff2f92;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.form-wrapper button:hover {
+  transform: translateY(-3px);/*поднятие кнопки при наведении*/
+  box-shadow: 0 8px 20px rgba(255, 47, 146, 0.3);
+}
+
+/* Модальное окно */
+.modal {
+    position: fixed;/*фиксированное позиционирование для модального окна, чтобы оно всегда было на экране*/
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,.6);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.modal.show {/*класс для отображения модального окна*/
+    display: flex;
+}
+
+.modal-content {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    max-width: 450px;
+    text-align: center;
+}
+
+.modal-content h2 {
+    color: #ff2f92;
+    margin-bottom: 15px;
+}
+
+.modal-content p {
+    margin-bottom: 25px;
+    line-height: 1.6;
+}

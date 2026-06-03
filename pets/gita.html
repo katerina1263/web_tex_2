@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Гита</title>
+
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/pet-page.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+    <script defer src="../js/active-menu.js"></script>
+    <script defer src="../js/menu.js"></script>
+    <script>
+      window.petSlides = [
+        { image: '../images/dogs/gita1.jpg', link: '../images/dogs/gita1.jpg', alt: 'Гита 1' },
+        { image: '../images/dogs/gita2.jpg', link: '../images/dogs/gita2.jpg', alt: 'Гита 2' },
+        { image: '../images/dogs/gita3.jpg', link: '../images/dogs/gita3.jpg', alt: 'Гита 3' },
+        { image: '../images/dogs/gita4.jpg', link: '../images/dogs/gita4.jpg', alt: 'Гита 4' }
+      ];
+    </script>
+    <script defer src="../js/slider.js"></script>
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="logo">Приют "Лапки и Хвост"</div>
+        <nav class="nav">
+          <ul class="nav-list">
+            <li><a href="../index.html">Главная</a></li>
+            <li><a href="../pets.html">Питомцы</a></li>
+            <li><a href="../form.html"> Будущим хозяевам </a></li>
+            <li><a href="../contacts.html"> Контакты </a></li>
+          </ul>
+        </nav>
+
+        <button class="burger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="pet-page">
+        <div class="container">
+          <div class="pet-wrapper">
+            <div class="gallery">
+              <a href="../images/dogs/gita1.jpg" id="slide-link">
+                <img src="../images/dogs/gita1.jpg" alt="Гита" id="current-slide" />
+              </a>
+            </div>
+
+            <div class="pet-info">
+              <h1>Гита</h1>
+              <ul>
+                <li><strong>Порода:</strong> метис</li>
+                <li><strong>Пол:</strong> сука</li>
+                <li><strong>Возраст:</strong> 5 лет 9 месяцев</li>
+                <li><strong>Рост:</strong> 52 см</li>
+                <li><strong>Вес:</strong> примерно 23 кг</li>
+                <li><strong>Прививки:</strong> сделаны</li>
+                <li><strong>Стерилизация:</strong> да</li>
+              </ul>
+              <h2>О питомце</h2>
+              <p>Гита — дружелюбная собака, которая любит внимание и компанию людей. Ей подойдёт активная семья, которая любит прогулки и заботу, а взамен она дарит преданность и тепло.</p>
+
+              <a href="../form.html" class="adopt-btn"> Заполнить анкету </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

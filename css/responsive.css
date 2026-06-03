@@ -1,0 +1,247 @@
+/*Бургер-меню*/
+@media (max-width: 992px) {/*медиа-запрос для экранов шириной до 992px*/
+  .burger {
+    display: block; /*показать бургер*/
+  }
+  .nav {
+    position: fixed; /*фиксированное позиционирование для навигации*/
+
+    top: 90px; /*расположить навигацию ниже шапки*/
+    right: -100%; /*скрыть навигацию за пределами экрана*/
+
+    width: 300px;
+    height: calc(100vh - 90px);
+
+    background: white;
+    box-shadow: -5px 0 10px rgba(0, 0, 0, 0.1);
+
+    transition: 0.3s;
+  }
+  .nav.active {
+    right: 0;
+  }
+  .nav-list {
+    flex-direction: column;
+    padding: 30px;
+  }
+}
+
+/* Главная страница */
+@media (max-width: 992px) {
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero {
+    padding: 40px 0;
+  }
+  .hero h1 {
+    font-size: 56px;
+  }
+  .hero-subtitle {
+    font-size: 24px;
+  }
+  .hero-image img {
+    width: 450px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero {
+    padding: 40px 0;
+  }
+  .hero h1 {
+    font-size: 38px;
+  }
+  .hero-subtitle {
+    font-size: 22px;
+  }
+  .hero-image img {
+    width: 100%;
+  }
+  .hero-btn {
+  padding: 15px 40px;
+}
+}
+
+/*Страница Питомцы*/
+@media (max-width: 992px) {
+  .pet-card {
+    min-width: calc((100% - 25px) / 2);
+  }
+}
+
+@media (max-width: 768px) {
+  .pet-card {
+    min-width: 100%;
+  }
+}
+
+/* Страница отдельной собаки*/
+@media (max-width: 992px) {
+  .pet-wrapper {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .gallery img {
+    height: 450px;
+  }
+  .pet-info h1 {
+    font-size: 48px;
+  }
+  .pet-info h2 {
+    font-size: 28px;
+  }
+  .pet-info li {
+    font-size: 18px;
+  }
+  .pet-info p {
+    font-size: 17px;
+    line-height: 1.7;
+  }
+  .adopt-btn {
+    padding: 16px 36px;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 576px) {
+  .gallery img{
+    height: 320px;
+  }
+  .pet-info h1 {
+    font-size: 36px;
+  }
+  .pet-info h2 {
+    font-size: 24px;
+  }
+  .pet-info li {
+    font-size: 16px;
+  }
+  .pet-info p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  .adopt-btn {
+    padding: 14px 32px;
+    font-size: 15px;
+  }
+}
+
+/* Форма */
+@media (max-width: 768px) {
+  .form-wrapper {
+    padding: 25px;
+  }
+  .form-wrapper h1 {
+    font-size: 32px;
+  }
+  .form-group input:not([type="radio"]):not([type="checkbox"]),
+  .form-group select,
+  .form-group textarea {
+    padding: 12px;
+    font-size: 15px;
+  }
+  .radio-group label,
+  .checkbox-group label {
+    padding: 12px 14px;
+    min-width: 150px;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 576px) {
+  .form-section {
+    padding: 40px 0;
+  }
+  .form-wrapper {
+    padding: 20px;
+    border-radius: 15px;
+  }
+  .form-wrapper h1 {
+    font-size: 28px;
+    margin-bottom: 25px;
+  }
+  .form-wrapper form {
+    gap: 18px;
+  }
+  .form-group input:not([type="radio"]):not([type="checkbox"]),
+  .form-group select,
+  .form-group textarea {
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 6px;
+  }
+  .form-group label {
+    margin-bottom: 8px;
+    font-size: 14px;
+  }
+  .radio-group,
+  .checkbox-group {
+    gap: 10px;
+  }
+  .radio-group label,
+  .checkbox-group label {
+    padding: 10px 12px;
+    min-width: 130px;
+    font-size: 13px;
+    border-radius: 12px;
+    gap: 8px;
+  }
+  button {
+    padding: 14px;
+    font-size: 16px;
+  }
+  .modal-content {
+    padding: 25px;
+    max-width: 85%;
+  }
+  .modal-content h2 {
+    font-size: 24px;
+    margin-bottom: 12px;
+  }
+  .modal-content p {
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+}
+
+/* Контакты */
+@media (max-width: 768px) {
+  .contacts-wrapper {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .contacts-info {
+    padding: 20px; /* больше внутреннего отступа на планшете */
+  }
+  .contacts-info h2 {
+    font-size: 22px;
+  }
+  .contacts-info p {
+    font-size: 15px;
+    margin: 6px 0;
+  }
+  .map iframe {
+    width: 100%;
+    height: 340px;
+  }
+}
+
+@media (max-width: 576px) {
+  .contacts-wrapper {
+    gap: 12px;
+  }
+  .contacts-info {
+    padding: 12px; /* компактный, но достаточный padding на мобиле */
+  }
+  .contacts-info h2 {
+    font-size: 20px;
+  }
+  .contacts-info p {
+    font-size: 14px;
+  }
+  .map iframe {
+    height: 240px;
+  }
+}

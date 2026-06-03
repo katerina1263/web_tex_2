@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Беляш</title>
+
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/pet-page.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+    <script defer src="../js/active-menu.js"></script>
+    <script defer src="../js/menu.js"></script>
+    <script>
+      window.petSlides = [
+        { image: '../images/dogs/belyash.jpg', link: '../images/dogs/belyash.jpg', alt: 'Беляш 1' },
+        { image: '../images/dogs/belyash1.jpg', link: '../images/dogs/belyash1.jpg', alt: 'Беляш 2' },
+        { image: '../images/dogs/belyash2.jpg', link: '../images/dogs/belyash2.jpg', alt: 'Беляш 3' },
+        { image: '../images/dogs/belyash3.jpg', link: '../images/dogs/belyash3.jpg', alt: 'Беляш 4' }
+      ];
+    </script>
+    <script defer src="../js/slider.js"></script>
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="logo">Приют "Лапки и Хвост"</div>
+        <nav class="nav">
+          <ul class="nav-list">
+            <li><a href="../index.html">Главная</a></li>
+            <li><a href="../pets.html">Питомцы</a></li>
+            <li><a href="../form.html"> Будущим хозяевам </a></li>
+            <li><a href="../contacts.html"> Контакты </a></li>
+          </ul>
+        </nav>
+
+        <button class="burger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="pet-page">
+        <div class="container">
+          <div class="pet-wrapper">
+            <div class="gallery">
+              <a href="../images/dogs/belyash1.jpg" id="slide-link">
+                <img src="../images/dogs/belyash1.jpg" alt="Беляш" id="current-slide" />
+              </a>
+            </div>
+
+            <div class="pet-info">
+              <h1>Беляш</h1>
+              <ul>
+                <li><strong>Порода:</strong> метис</li>
+                <li><strong>Пол:</strong> кобель</li>
+                <li><strong>Возраст:</strong> 7 лет 9 месяцев</li>
+                <li><strong>Рост:</strong> 50 см</li>
+                <li><strong>Вес:</strong> примерно 24 кг</li>
+                <li><strong>Прививки:</strong> сделаны</li>
+                <li><strong>Стерилизация:</strong> нет</li>
+              </ul>
+              <h2>О питомце</h2>
+              <p>Беляш — дружелюбный и активный пёс, который любит игры и прогулки. Он быстро находит общий язык с людьми и рад быть рядом с семьёй, которая уделяет ему внимание.</p>
+
+              <a href="../form.html" class="adopt-btn"> Заполнить анкету </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

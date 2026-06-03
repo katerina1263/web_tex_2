@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f8f8;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1; /*занимает всё свободное пространство*/
+}
+
+img {
+  max-width: 100%;
+  display: block; /*блочный объект*/
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Контейнер */
+.container {
+  width: 90%;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* Шапка*/
+.header {
+  background: #ffffff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  position: sticky; /*прилипание при прокрутке*/
+  top: 0; /*прилипание к верхнему краю*/
+  z-index: 1000; /*управление слоями*/
+}
+
+.header .container {
+  height: 90px;
+  display: flex;
+  justify-content: space-between; /*разнести элементы по краям*/
+  align-items: center; /*вертикальное выравнивание*/
+}
+
+/* Логотип */
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+  color: #ff2f92;
+}
+
+/* Меню */
+.nav-list {
+  display: flex;
+  gap: 35px; /*расстояние между пунктами меню*/
+  list-style: none;
+}
+
+.nav-list a {
+  color: #333;
+  font-size: 18px;
+  font-weight: 700;
+  transition: 0.3s; /*плавный переход при наведении*/
+}
+
+.nav-list a:hover {
+  color: #ff2f92;
+}
+
+.nav-list a.active {
+  color: #ff2f92;
+}
+
+/* Бургер меню */
+.burger {
+  display: none; /*скрыть на больших экранах*/
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.burger span {
+  display: block; /*каждая полоска - отдельный блок*/
+  width: 30px;
+  height: 3px;
+  margin: 5px 0;
+  background: #333;
+}
+
+/*Главная страница*/
+.hero {
+  min-height: calc(100vh - 90px); /*вычитаем высоту шапки*/
+  display: flex;
+  align-items: center;
+  background: #f8f8f8;
+}
+
+.hero-container {
+  display: flex;
+  justify-content: space-between; /*разнести по краям*/
+  align-items: center;
+  gap: 50px; /*расстояние между текстом и изображением*/
+}
+
+.hero-content {
+  max-width: 500px;
+}
+
+.hero-subtitle {
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+.hero-subtitle span {
+  color: #ff2f92;
+  font-weight: bold;
+}
+
+.section-title {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.hero h1 {
+  font-size: 72px;
+  line-height: 1.05;
+  font-weight: 900;
+  margin-bottom: 40px;
+  color: #111;
+}
+
+.hero-btn {
+  display: inline-block;
+  background: #ff2f92;
+  color: white;
+  padding: 18px 60px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  transform: translateY(-3px);/*поднятие кнопки при наведении*/
+  box-shadow: 0 8px 20px rgba(255, 47, 146, 0.3);
+}
+
+.hero-image img {
+  width: 600px;
+}
+
+

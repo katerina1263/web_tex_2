@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Букер</title>
+
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/pet-page.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+    <script defer src="../js/active-menu.js"></script>
+    <script defer src="../js/menu.js"></script>
+    <script>
+      window.petSlides = [
+        { image: '../images/dogs/buker1.jpg', link: '../images/dogs/buker1.jpg', alt: 'Букер 1' },
+        { image: '../images/dogs/buker2.jpg', link: '../images/dogs/buker2.jpg', alt: 'Букер 2' },
+        { image: '../images/dogs/buker3.jpg', link: '../images/dogs/buker3.jpg', alt: 'Букер 3' },
+        { image: '../images/dogs/buker4.jpg', link: '../images/dogs/buker4.jpg', alt: 'Букер 4' }
+      ];
+    </script>
+    <script defer src="../js/slider.js"></script>
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="logo">Приют "Лапки и Хвост"</div>
+        <nav class="nav">
+          <ul class="nav-list">
+            <li><a href="../index.html">Главная</a></li>
+            <li><a href="../pets.html">Питомцы</a></li>
+            <li><a href="../form.html"> Будущим хозяевам </a></li>
+            <li><a href="../contacts.html"> Контакты </a></li>
+          </ul>
+        </nav>
+
+        <button class="burger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="pet-page">
+        <div class="container">
+          <div class="pet-wrapper">
+            <div class="gallery">
+              <a href="../images/dogs/buker1.jpg" id="slide-link">
+                <img src="../images/dogs/buker1.jpg" alt="Букер" id="current-slide" />
+              </a>
+            </div>
+
+            <div class="pet-info">
+              <h1>Букер</h1>
+              <ul>
+                <li><strong>Порода:</strong> метис</li>
+                <li><strong>Пол:</strong> кобель</li>
+                <li><strong>Возраст:</strong> 8 лет 10 месяцев</li>
+                <li><strong>Рост:</strong> 65 см</li>
+                <li><strong>Вес:</strong> примерно 30 кг</li>
+                <li><strong>Прививки:</strong> сделаны</li>
+                <li><strong>Стерилизация:</strong> нет</li>
+              </ul>
+              <h2>О питомце</h2>
+              <p>Букер — крупный, но очень добрый пёс. Он любит активные игры, прогулки и просторно место для отдыха. Ему подойдёт семья, готовая уделить внимание и заботу.</p>
+
+              <a href="../form.html" class="adopt-btn"> Заполнить анкету </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
